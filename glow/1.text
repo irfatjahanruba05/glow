@@ -1,0 +1,47 @@
+
+1)Products:
+ProductID (Primary Key)
+Name
+Description
+Price
+QuantityAvailable
+ImageURL
+
+
+3)Customers:
+CustomerID (Primary Key)
+name
+username
+Email
+Password
+ShippingAddress
+BillingAddress
+
+4)Orders:
+OrderID (Primary Key)
+CustomerID (Foreign Key to Customers)
+OrderDate
+TotalAmount
+OrderStatus (e.g., Pending, Shipped, Delivered)
+
+5)OrderItems:
+OrderItemID (Primary Key)
+OrderID (Foreign Key to Orders)
+ProductID (Foreign Key to Products)
+Quantity
+UnitPrice
+
+6)Shopping Carts (or CartItems):
+CartItemID (Primary Key)
+CustomerID (Foreign Key to Customers)
+ProductID (Foreign Key to Products)
+Quantity
+AddedDate
+
+7)Payments:
+PaymentID (Primary Key)
+OrderID (Foreign Key to Orders)
+PaymentMethod (e.g., Credit Card, PayPal)
+TransactionID
+PaymentDate
+Amount

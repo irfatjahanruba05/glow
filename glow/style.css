@@ -1,0 +1,57 @@
+@import url(https://fonts.googleapis.com/css?family=Roboto:300,400);
+@import url(https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css);
+
+body {
+ background: #f4e9f5ff ;
+ font-family: cursive;
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+  
+.container{
+       max-width:400px;
+       margin:32px auto;
+       background: linear-gradient(to right, #d0a2ebff, #e7c375);
+       border:1px solid #edd5f8;
+       border-radius:16px;
+       padding:24px 28px;
+       box-shadow:0 12px 28px rgba(62,6,78,.10);
+     }
+    
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+input[type="submit"] {
+  background-color: #070707;
+  color: rgb(255, 249, 249);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: cursive;
+}
+
+input[type="submit"]:hover {
+  background-color: #3e064e;
+}
+
+  
+  
