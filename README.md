@@ -1,7 +1,7 @@
 **Glow :** 
 
 Glow is a skincare shopping website for our Web Programming course at East West University in Summer 2025.
-
+![Glow homepage](home.PNG).
 
 **What it does:**
 
